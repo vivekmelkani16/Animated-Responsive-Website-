@@ -1,8 +1,42 @@
-# React + Vite
+# 🚀 Animated Responsive Website (React + Vite)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern responsive website built using React and Vite with smooth animations and interactive UI components.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🌐 Live Demo
+https://animated-responsive-website.vercel.app
+
+---
+
+## 🛠️ Tech Stack
+- React.js
+- Vite
+- JavaScript
+- CSS
+- GSAP / Animations
+
+---
+
+## ✨ Features
+- Fully responsive design (mobile-first)
+- Smooth animations and transitions
+- Interactive UI components
+- Fast performance using Vite
+- Clean component-based architecture
+
+---
+
+## 🎯 Highlights
+- Built using modern React architecture
+- Optimized rendering and performance
+- Implemented reusable components
+
+---
+
+## ⚙️ Setup
+```bash
+git clone https://github.com/vivekmelkani16/Animated-Responsive-Website.git
+cd project
+npm install
+npm run dev
